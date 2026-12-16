@@ -5,10 +5,11 @@ from typing import Annotated
 from sqlalchemy.ext.asyncio import AsyncSession
 from app.db.session import get_db
 from sqlalchemy import text
-from app.api import auth
+from app.api import auth, users
 
 app = FastAPI(title=settings.app_name)
 app.include_router(auth.router)
+app.include_router(users.router)
 
 #Used "Depends", "Dependancy Injection" & "Annotated" features for learning purpose
 async def get_time():
