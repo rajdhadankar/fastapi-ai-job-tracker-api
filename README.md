@@ -214,9 +214,9 @@ docker compose down
 - [x] Async SQLAlchemy 2.0 engine, `get_db` dependency, and live `/health` DB ping
 - [x] `DeclarativeBase`, `User` ORM model with `uuid.uuid7`, and Async Alembic setup
 - [x] Generate and apply initial Alembic migration for the `users` table
-- [ ] User registration, password hashing, and JWT authentication
-- [ ] Job application CRUD endpoints with filtering and status tracking
-- [ ] AI-powered job tracking & resume analysis integration
+- [x] User registration, password hashing, and JWT authentication
+- [x] Job application CRUD endpoints with filtering and status tracking
+- [x] AI-powered job tracking & resume analysis integration
 
 ---
 

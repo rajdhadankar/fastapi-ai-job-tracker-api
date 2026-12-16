@@ -14,6 +14,9 @@ class Settings(BaseSettings):
 
     secret_key: str
 
+    access_token_expire_minutes: int = 30
+    refresh_token_expire_days: int = 7
+
     @property
     def database_url(self) -> URL:
         database_url_info = URL.create(
